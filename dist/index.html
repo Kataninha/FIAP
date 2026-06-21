@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>slyce</title>
+
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body class="bg-[#000000e0]">
+    <header>
+        <div class="w-full flex justify-between items-center py-4 px-8 bg-zinc-900">
+            <div class="flex items-center">
+                <span class="text-white font-bold text-2xl tracking-tighter font-sans ml-10">SLYCE</span>
+                <span class="w-4 h-4 bg-[#00E65B] rounded-full ml-1.5 mt-1"></span>
+            </div>
+            <div class="text-zinc-400 text-sm font-sans">
+                Já tem uma conta?
+                <a href="#" class="text-green-500 font-semibold hover:text-green-600 transition-colors ml-1">Entrar</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="min-h-screen bg-[#0d0d0d] flex justify-center items-center p-6 font-sans">
+  
+  <div class="max-w-5xl w-full grid grid-cols-1 md:grid-cols-2 gap-6">
+
+    <div class="bg-[#141414] rounded-3xl p-10 flex flex-col border border-zinc-800/50">
+      
+      <div class="flex flex-col items-center text-center mb-10">
+        <div class="flex items-center justify-center mb-2">
+          <span class="text-white font-extrabold text-4xl tracking-tighter">SLYCE</span>
+          <span class="w-4 h-4 bg-[#00E65B] rounded-full ml-1 mt-1"></span>
+        </div>
+        <p class="text-zinc-400 text-sm">Não gerencie seu saldo.</p>
+        <h2 class="text-white text-xl font-medium tracking-wide">Gerencie suas escolhas</h2>
+      </div>
+
+      <ul class="space-y-5 text-sm text-zinc-300 flex-1">
+        <li class="flex items-start gap-3">
+          <span class="w-2 h-2 rounded-full bg-[#00E65B] mt-1.5 flex-shrink-0"></span>
+          <p><span class="text-cyan-400 font-medium">Distribua sua renda</span> em <span class="text-white font-semibold">fatias inteligentes</span> por categoria</p>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="w-2 h-2 rounded-full bg-[#00E65B] mt-1.5 flex-shrink-0"></span>
+          <p>Veja o <span class="text-white font-semibold">o que planejei vs. o que gastei</span> de cada mês</p>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="w-2 h-2 rounded-full bg-[#00E65B] mt-1.5 flex-shrink-0"></span>
+          <p>Seu histórico para sempre, buscando evolução e análise</p>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="w-2 h-2 rounded-full bg-[#00E65B] mt-1.5 flex-shrink-0"></span>
+          <p>Consultoria financeira com <span class="text-white font-semibold">privacidade controlada</span> por você</p>
+        </li>
+      </ul>
+
+      <hr class="border-zinc-800 my-8">
+
+      <div class="flex items-center gap-8">
+        <div>
+          <p class="text-[#00E65B] font-bold text-xl leading-none">100%</p>
+          <p class="text-zinc-500 text-xs mt-1">gratuito</p>
+        </div>
+        <div>
+          <p class="text-[#00E65B] font-bold text-xl leading-none flex items-center gap-1">
+            5.0
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </p>
+          <p class="text-zinc-500 text-xs mt-1">avaliação</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="bg-[#141414] rounded-3xl p-10 border border-zinc-800/50 flex flex-col justify-between">
+      
+      <div>
+        <h2 class="text-2xl font-semibold text-white mb-1">Dados pessoais</h2>
+        <p class="text-zinc-500 text-xs mb-6">Seus dados são protegidos e nunca vendidos</p>
+
+        <form class="space-y-4">
+          <div>
+            <label class="text-white text-xs font-medium mb-1.5 block">Nome completo</label>
+            <input type="text" placeholder="Victor Meira Alves" class="w-full bg-[#E5E5E5] text-zinc-900 rounded-xl px-4 py-3 outline-none text-sm placeholder-zinc-400 focus:ring-2 focus:ring-[#00E65B] transition-all">
+          </div>
+
+          <div>
+            <label class="text-white text-xs font-medium mb-1.5 block">E-mail</label>
+            <input type="email" placeholder="victor@gmail.com" class="w-full bg-[#E5E5E5] text-zinc-900 rounded-xl px-4 py-3 outline-none text-sm placeholder-zinc-400 focus:ring-2 focus:ring-[#00E65B] transition-all">
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label class="text-white text-xs font-medium mb-1.5 block">CPF</label>
+              <input type="text" placeholder="000.000.000-00" class="w-full bg-[#E5E5E5] text-zinc-900 rounded-xl px-4 py-3 outline-none text-sm placeholder-zinc-400 focus:ring-2 focus:ring-[#00E65B] transition-all">
+            </div>
+            <div>
+              <label class="text-white text-xs font-medium mb-1.5 block">Data de nascimento</label>
+              <input type="date" class="w-full bg-[#E5E5E5] text-zinc-900 rounded-xl px-4 py-3 outline-none text-sm focus:ring-2 focus:ring-[#00E65B] transition-all text-zinc-500">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label class="text-white text-xs font-medium mb-1.5 block">Senha</label>
+              <input type="password" placeholder="••••••••" class="w-full bg-[#E5E5E5] text-zinc-900 rounded-xl px-4 py-3 outline-none text-sm placeholder-zinc-400 focus:ring-2 focus:ring-[#00E65B] transition-all">
+            </div>
+            <div>
+              <label class="text-white text-xs font-medium mb-1.5 block">Confirmar senha</label>
+              <input type="password" placeholder="••••••••" class="w-full bg-[#E5E5E5] text-zinc-900 rounded-xl px-4 py-3 outline-none text-sm placeholder-zinc-400 focus:ring-2 focus:ring-[#00E65B] transition-all">
+            </div>
+          </div>
+
+          <div class="mt-6 space-y-3">
+            <label class="flex items-start gap-3 cursor-pointer group">
+              <input type="checkbox" class="w-4 h-4 mt-0.5 rounded bg-zinc-800 border-zinc-700 text-[#00E65B] focus:ring-[#00E65B]">
+              <span class="text-xs text-zinc-400 leading-tight group-hover:text-zinc-300 transition-colors">
+                Autorizo o uso dos meus dados para fins de análise e apoio do consultor financeiro. Posso revogar esse acesso a qualquer momento.
+              </span>
+            </label>
+            <label class="flex items-center gap-3 cursor-pointer group">
+              <input type="checkbox" class="w-4 h-4 rounded bg-zinc-800 border-zinc-700 text-[#00E65B] focus:ring-[#00E65B]">
+              <span class="text-xs text-zinc-400 group-hover:text-zinc-300 transition-colors">
+                Li e aceito os <a href="#" class="text-[#00E65B] hover:underline">Termos de Uso</a> e a <a href="#" class="text-[#00E65B] hover:underline">Política de Privacidade</a> do App.
+              </span>
+            </label>
+          </div>
+        </form>
+      </div>
+
+      <div class="mt-8">
+        <button class="w-full bg-[#00E65B] text-zinc-900 font-bold text-base rounded-xl py-3.5 hover:bg-[#00c950] transition-colors shadow-lg shadow-[#00E65B]/10">
+          Criar minha conta grátis
+        </button>
+        <p class="text-center text-[10px] text-zinc-500 mt-3">
+          Ao criar conta você concorda com nossos termos.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+    </main>
+</body>
+
+</html>
